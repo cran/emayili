@@ -1,7 +1,7 @@
 Type: Package
 Package: emayili
 Title: Send Email Messages
-Version: 0.9.3
+Version: 0.9.4
 Authors@R: 
     c(person(given = c("Andrew", "B."),
              family = "Collier",
@@ -47,21 +47,22 @@ Imports: base64enc, commonmark, curl (>= 4.0), digest, dplyr, glue,
         rmarkdown, rvest, stringi, stringr, tidyr, urltools, xfun, xml2
 Suggests: cld2, cld3, gpg, here, jinjar, lintr, memoise, testthat (>=
         2.1.0), roxygen2, showtext, Microsoft365R
+Additional_repositories: https://ropensci.r-universe.dev
 SystemRequirements: The function render() requires Pandoc
         (http://pandoc.org). To use PGP/GnuPG encryption requires gpg.
 Encoding: UTF-8
 RoxygenNote: 7.3.2
 KeepSource: true
 NeedsCompilation: no
-Packaged: 2025-02-07 05:18:37 UTC; wookie
+Packaged: 2026-12-03 11:55:03 UTC; wookie
 Author: Andrew B. Collier [aut, cre, cph],
   Matt Dennis [ctb],
-  Antoine Bichat [ctb] (<https://orcid.org/0000-0001-6599-7081>),
+  Antoine Bichat [ctb] (ORCID: <https://orcid.org/0000-0001-6599-7081>),
   Daniel Fahey [ctb],
   Johann R. Kleinbub [ctb],
   Panagiotis Moulos [ctb],
   Swechhya Bista [ctb],
-  Colin Fay [ctb] (<https://orcid.org/0000-0001-7343-1846>)
+  Colin Fay [ctb] (ORCID: <https://orcid.org/0000-0001-7343-1846>)
 Maintainer: Andrew B. Collier <andrew.b.collier@gmail.com>
 Repository: CRAN
-Date/Publication: 2025-02-07 05:40:02 UTC
+Date/Publication: 2026-12-03 13:40:02 UTC
